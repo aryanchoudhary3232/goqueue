@@ -23,8 +23,8 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/aryan-choudhary3232/goqueue"
-	"github.com/aryan-choudhary3232/goqueue/admin"
+	"github.com/aryanchoudhary3232/goqueue"
+	"github.com/aryanchoudhary3232/goqueue/admin"
 	"github.com/jackc/pgx/v5/pgxpool"
 	"github.com/prometheus/client_golang/prometheus"
 	"github.com/prometheus/client_golang/prometheus/collectors"

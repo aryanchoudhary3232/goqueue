@@ -1,4 +1,4 @@
-module github.com/aryan-choudhary3232/goqueue
+module github.com/aryanchoudhary3232/goqueue
 
 go 1.27.2
 

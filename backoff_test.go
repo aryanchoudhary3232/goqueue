@@ -10,12 +10,12 @@ import (
 func TestExponentialBackoffNoJitter(t *testing.T) {
 	b := ExponentialBackoff(time.Second, 10*time.Second, 0)
 	cases := map[int]time.Duration{
-		0: time.Second, // treated as attempt 1
-		1: time.Second,
-		2: 2 * time.Second,
-		3: 4 * time.Second,
-		4: 8 * time.Second,
-		5: 10 * time.Second, // capped
+		0:    time.Second, // treated as attempt 1
+		1:    time.Second,
+		2:    2 * time.Second,
+		3:    4 * time.Second,
+		4:    8 * time.Second,
+		5:    10 * time.Second, // capped
 		1000: 10 * time.Second,
 	}
 	for attempt, want := range cases {

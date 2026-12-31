@@ -16,7 +16,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/aryan-choudhary3232/goqueue"
+	"github.com/aryanchoudhary3232/goqueue"
 	"github.com/jackc/pgx/v5/pgxpool"
 )
 

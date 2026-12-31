@@ -10,7 +10,7 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/aryan-choudhary3232/goqueue"
+	"github.com/aryanchoudhary3232/goqueue"
 )
 
 // Options configures the handler.
